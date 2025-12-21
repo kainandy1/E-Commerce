@@ -145,11 +145,12 @@ HIGHLIGHTS
 
 */
 
-#highlight {
+#highlights {
     position: relative;
 }
 
-#highlight:after {
+#highlights:after,
+#highlights:before {
     background: url('assets/wave.svg');    
     content:"";
     position:absolute;
@@ -157,7 +158,7 @@ HIGHLIGHTS
     left: 0;
     transform: translateY(-100%);
     width: 101vw;
-    height: 12px;
+    height: 12vw;
     background-size: cover;
     background-repeat: no-repeat;
     z-index: 1;
@@ -172,7 +173,6 @@ HIGHLIGHTS
     width: calc(100% / 3);
     display: flex;
     align-items: center;
-    justify-content: center;
     flex-direction: column;
 }
 
