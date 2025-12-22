@@ -230,14 +230,17 @@ FEATURES
     flex-wrap: wrap;
 }
 
-.book__img {
-    display: flex;
-}
-
 .book {
     width: 25%;
     padding: 24px;
 }
+
+.book__img {
+    display: flex;
+}
+
+    width: 25%;
+    padding: 24px;
 
 .book__img {
     max-height: 380px;
@@ -263,7 +266,7 @@ FEATURES
 
 .book__title:hover {
     text-decoration: underline;
-    cursor: no-drop;
+    cursor: not-allowed;
 }
 
 .book__ratings {
@@ -279,7 +282,8 @@ FEATURES
 
 /* 
 
-RECENT
+EXPLORE
 
 */
+
 
