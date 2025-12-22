@@ -225,6 +225,11 @@ FEATURES
     background-color: rgba(115, 66, 214, 0.2);
 }
 
+.books {
+    display: flex;
+    flex-wrap: wrap;
+}
+
 .book__img {
     display: flex;
 }
@@ -238,19 +243,42 @@ FEATURES
     max-height: 380px;
     transition: all 300ms ease;
     cursor: no drop;
+    object-fit: contain;
 }
 
 .book__img--wrapper {
     margin-bottom: 8px;
     border-radius: 4px;
-    overflow: hidden;
     display: flex;
 }
+
+ .book__title {
+    font-size: 20px;
+    margin-bottom: 8px;
+ }
 
 .book:hover .book__img {
     transform: scale(1.03);
 }
 
-.book__title {
-    
+.book__title:hover {
+    text-decoration: underline;
+    cursor: no-drop;
 }
+
+.book__ratings {
+    margin-bottom: 8px;
+    color: #fabf2a
+}
+
+.book__price--normal {
+    text-decoration: line-through;
+    color: #bfbfbf;
+    padding-right: 6px;
+}
+
+/* 
+
+RECENT
+
+*/
