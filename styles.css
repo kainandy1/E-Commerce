@@ -100,9 +100,16 @@ li {
     background-color: #242424;
     top: 0;
     left: 0;
-    right 0;
+    right: 0;
     bottom: 0;
     z-index: 100;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.mmenu--open .menu__backdrop {
+    display: flex;
 }
 
 .menu__links {
@@ -383,4 +390,8 @@ footer {
 
 .footer__link {
     padding: 0 8px;
+}
+
+@media (max-width: 550px) {
+    
 }
