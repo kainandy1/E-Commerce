@@ -157,7 +157,7 @@ LANDING
 }
 
 header {
-    max-height: calc(100vh - 80px);
+    height: calc(100vh - 80px);
 }
 
 .header__container {
@@ -267,6 +267,7 @@ HIGHLIGHTS
 
 .highlight__wrapper {
     display: flex;
+    flex-wrap: wrap;
 }
 
 .highlight {
@@ -445,5 +446,10 @@ footer {
 
     .highlight {
         width: 100%;
+        margin-bottom: 24px;
+    }
+
+    .highlight:not(:last-child) {
+        margin-bottom: 24px;
     }
 }
